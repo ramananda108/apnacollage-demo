@@ -1,3 +1,3 @@
 # apnacollage-demo
-my first repo
+this my first repo
 Auther - ramananda sau
